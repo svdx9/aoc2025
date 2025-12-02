@@ -9,7 +9,7 @@ def debug(*args: t.Any) -> None:
         print(*args)
 
 
-def get_rotations(filename: str):
+def get_rotations(filename: str) -> c.Generator[str, None, None]:
     with open(filename, "r") as file:
         for line in file:
             line = line.strip()
